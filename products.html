@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Glow Skincare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">🌸 Glow Skincare</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home / CV</a></li>
+        <li><a href="products.html" class="active">Products <span class="cart-count" id="cart-count">0</span></a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <h1>Our Products</h1>
+    <p>Gentle skincare for every day. Pick a category to filter.</p>
+  </header>
+
+  <main class="container">
+    <section>
+      <p class="notice">⚠️ <strong>Sample products:</strong> the names, prices and pictures below are placeholders. Replace them with your real products.</p>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cleanser">Cleansers</button>
+        <button class="filter-btn" data-filter="serum">Serums</button>
+        <button class="filter-btn" data-filter="moisturizer">Moisturizers</button>
+        <button class="filter-btn" data-filter="sunscreen">Sunscreen</button>
+      </div>
+
+      <div class="product-grid">
+        <!-- To add a product: copy one <div class="card product">…</div> block and change the text -->
+        <div class="card product" data-type="cleanser">
+          <div class="product-img" style="background:#e8f3ee;"><span class="sample-badge">SAMPLE</span>🫧</div>
+          <div class="product-body">
+            <h3>Gentle Foam Cleanser</h3>
+            <p>Sample product. A soft daily face wash.</p>
+            <div class="product-foot"><span class="price">$9.00</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="cleanser">
+          <div class="product-img" style="background:#eef0fa;"><span class="sample-badge">SAMPLE</span>💧</div>
+          <div class="product-body">
+            <h3>Micellar Water</h3>
+            <p>Sample product. Removes makeup and dirt.</p>
+            <div class="product-foot"><span class="price">$7.50</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="serum">
+          <div class="product-img" style="background:#fff2dc;"><span class="sample-badge">SAMPLE</span>🍊</div>
+          <div class="product-body">
+            <h3>Vitamin C Serum</h3>
+            <p>Sample product. A light serum for bright-looking skin.</p>
+            <div class="product-foot"><span class="price">$15.00</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="serum">
+          <div class="product-img" style="background:#e6f1fb;"><span class="sample-badge">SAMPLE</span>✨</div>
+          <div class="product-body">
+            <h3>Hydrating Serum</h3>
+            <p>Sample product. Helps skin feel soft and fresh.</p>
+            <div class="product-foot"><span class="price">$14.00</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="moisturizer">
+          <div class="product-img" style="background:#fbe9ec;"><span class="sample-badge">SAMPLE</span>🌸</div>
+          <div class="product-body">
+            <h3>Rose Day Cream</h3>
+            <p>Sample product. A light moisturizer for daytime.</p>
+            <div class="product-foot"><span class="price">$12.00</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="moisturizer">
+          <div class="product-img" style="background:#efe8f8;"><span class="sample-badge">SAMPLE</span>🌙</div>
+          <div class="product-body">
+            <h3>Night Repair Cream</h3>
+            <p>Sample product. A richer cream for nighttime.</p>
+            <div class="product-foot"><span class="price">$16.00</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="sunscreen">
+          <div class="product-img" style="background:#fff8d6;"><span class="sample-badge">SAMPLE</span>☀️</div>
+          <div class="product-body">
+            <h3>Daily Sunscreen SPF 50</h3>
+            <p>Sample product. Everyday sun protection.</p>
+            <div class="product-foot"><span class="price">$11.00</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+
+        <div class="card product" data-type="sunscreen">
+          <div class="product-img" style="background:#e9f6f6;"><span class="sample-badge">SAMPLE</span>🧴</div>
+          <div class="product-body">
+            <h3>Sun Gel for Oily Skin</h3>
+            <p>Sample product. A non-sticky sun gel.</p>
+            <div class="product-foot"><span class="price">$12.50</span><button class="btn add-btn">Add to cart</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Glow Skincare · Cheyeab Morn
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

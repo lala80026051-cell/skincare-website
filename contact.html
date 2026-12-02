@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Glow Skincare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">🌸 Glow Skincare</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home / CV</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <h1>Contact Us</h1>
+    <p>Questions about a product or an order? Send us a message.</p>
+  </header>
+
+  <main class="container">
+    <section class="contact-grid">
+      <div class="card">
+        <h2 style="margin-top: 0;">Get in touch</h2>
+        <p>📞 (+855) 68 553 998</p>
+        <p>✉️ <a href="mailto:Kh3614413@gmail.com">Kh3614413@gmail.com</a></p>
+        <p>📍 Phnom Penh, Cambodia</p>
+        <p style="color: var(--muted);">Opening hours (sample): Mon – Sat, 8:00 – 18:00</p>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top: 0;">Send a message</h2>
+        <form id="contact-form">
+          <label for="name">Your name</label>
+          <input type="text" id="name" required>
+
+          <label for="email">Email or phone</label>
+          <input type="text" id="email" required>
+
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option>Product question</option>
+            <option>Order</option>
+            <option>Other</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" required></textarea>
+
+          <p style="margin: 16px 0 0;"><button type="submit" class="btn">Send</button></p>
+          <p class="form-msg" id="form-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Glow Skincare · Cheyeab Morn
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
